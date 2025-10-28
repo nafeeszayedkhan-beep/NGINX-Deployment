@@ -1,0 +1,11 @@
+nginx-gke-deploy/
+│
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+│
+├── k8s/
+│   ├── deployment.yaml
+│   └── service.yaml
+│
+└── README.md
